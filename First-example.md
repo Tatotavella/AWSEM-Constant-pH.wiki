@@ -4,7 +4,7 @@ First you have to create a LAMMPS run in the same way that is done for a regular
 Then you have to follow these steps:
 * Create a folder called "**MC_params**". It's going to contain the input parameter files for the Monte Carlo scheme. Three files will be needed: "**PKA_SELF.data**", "**MC.data**" and "**CHARGE.data**"
   * _File PKA_SELF.data_:  
-  This file contains information about reference pKas of residues, i.e "water pKa" and also the value of local neighbour penalty per type of residue. The first line should state how many references are given. One letter code for aminoacids is extended using "X" for N-terminal and "Z" for C-terminal.
+  This file contains information about reference pKas of residues, i.e. "water pKa" and also the value of local neighbour penalty per type of residue. The first line should state how many references are given. One letter code for aminoacids is extended using "X" for N-terminal and "Z" for C-terminal.
   * _File MC.data_:  
   This file is used to set up general features of the scheme and also global parameters of the local neighbour penalty. **The number of charged residues is an important parameter** that is linked to the file CHARGE.data. Monte Carlo frequency is set in terms of molecular dynamics steps. Total runtime steps is needed and should be the same number as the one in the LAMMPS input script. Monte Carlo temperature is set and linear ramps are allowed. Each term of the Monte Carlo energy difference has a flag and can be turned on or off. **The pH of the simulation is set in this file**.
   * _File CHARGE.data_:  
