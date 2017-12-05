@@ -2,7 +2,7 @@
 
 First you have to create a LAMMPS run in the same way that is done for a regular AWSEM simulation.
 Then you have to follow these steps:
-* Create a folder called "**MC_params**". It's going to contain the input parameter files for the Monte Carlo scheme. Three files will be needed: "**PKA_SELF.data**", "**MC.data**" and "**CHARGE.data**"
+* Create a folder called "**MC_params**". It's going to contain the input parameter files for the Monte Carlo scheme. Three files will be needed: "**PKA_SELF.data**", "**MC.data**" and "**CHARGE.data**". These files are in the repository folder called **input_files_example**
   * _File PKA_SELF.data_:  
   This file contains information about reference pKas of residues, i.e. "water pKa" and also the value of local neighbour penalty per type of residue. The first line should state how many references are given. One letter code for aminoacids is extended using "X" for N-terminal and "Z" for C-terminal.
   * _File MC.data_:  
